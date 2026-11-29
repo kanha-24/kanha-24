@@ -10,4 +10,4 @@ const developer =
     tooling: ["Git / GitHub", "Docker", "npm / pnpm", "Vite", "ESLint"]
   },
   philosophy: "Build, refactor, benchmark, evolve."
-};```
+};
